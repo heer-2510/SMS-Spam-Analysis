@@ -1,7 +1,7 @@
 SMS Spam Analysis Dashboard
 
 📊 Project Overview
-This project analyzes SMS messages to classify them as Spam or Not Spam using data modeling and visualization in Power BI. The dashboard provides insights into message distribution and model accuracy.
+- This project analyzes SMS messages to classify them as Spam or Not Spam using data modeling and visualization in Power BI. The dashboard provides insights into message distribution and model accuracy.
 
 🎯 Objectives
 - Analyze SMS dataset
